@@ -1,6 +1,10 @@
 <h1 align="center">langhost</h1>
 
 <p align="center">
+  <a href="README.zh-CN.md">中文文档</a>
+</p>
+
+<p align="center">
   <strong>Open-source, self-hosted LangGraph Agent Server.</strong><br/>
   Production Postgres + Redis. Same SDK. Same Studio. Zero code changes.
 </p>
